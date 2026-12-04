@@ -1,0 +1,243 @@
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:16:34.880833
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:16:51.975543
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:18:56.084476
+WARNING:root:Updated date not found for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 20:18:56.436906
+WARNING:root:Updated date not found for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 20:18:56.507365
+WARNING:root:Updated date not found for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Performing data analysis
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:21:40.170717
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:21:50.620648
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:23:30.542907
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:25:21.003469
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 20:25:21.111725
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 20:25:21.183273
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Performing data analysis
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:25:35.527793
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 20:25:35.597444
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 20:25:35.754619
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Performing data analysis
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:29:50.172429
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 20:29:51.164016
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 20:29:51.236994
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Performing data analysis
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:30:26.059108
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 20:30:26.139992
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 20:30:26.212868
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Performing data analysis
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:33:14.725145
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 20:33:14.858754
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 20:33:14.929184
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Performing data analysis
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:33:35.375727
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 20:33:35.482242
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 20:33:35.551821
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+WARNING:root:Forecast date not found in block for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Performing data analysis
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:38:30.592693
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 20:38:30.700845
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 20:38:30.763941
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Performing data analysis
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:57:12.476266
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:57:24.160163
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 20:57:24.256819
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 20:57:24.355307
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Performing data analysis
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 20:57:37.780249
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 21:00:29.142330
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 21:00:29.245295
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 21:00:29.309951
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 21:12:58.272372
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 21:13:46.749565
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 21:17:47.426497
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 21:17:47.608673
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 21:17:47.678795
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 21:17:56.022220
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 21:17:56.161184
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 21:17:56.264713
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-23 21:27:05.003411
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-23 21:27:05.111493
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-23 21:27:05.174393
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-09-24 15:51:46.200923
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-09-24 15:51:47.945197
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-09-24 15:51:48.059065
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-10-07 15:30:32.990007
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-10-07 15:30:34.000444
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-10-07 15:30:34.440334
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/sydney.html at 2024-10-07 15:31:09.776831
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/sydney.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/melbourne.html at 2024-10-07 15:31:10.229485
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/melbourne.html
+INFO:root:Scraping data from https://prog2007.it.scu.edu.au/weather/brisbane.html at 2024-10-07 15:31:10.671284
+INFO:root:Scraping complete for https://prog2007.it.scu.edu.au/weather/brisbane.html
